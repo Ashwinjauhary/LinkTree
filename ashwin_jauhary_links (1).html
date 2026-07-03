@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ashwin Jauhary | Sticker Bomb Links</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="https://avatars.githubusercontent.com/u/202057629?v=4" type="image/jpeg">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts for Sticker Bomb aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Montserrat for the heavy tilted headers, Nunito for the friendly rounded body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,900;1,900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        sticker: {
+                            red: '#ff4757',
+                            blue: '#1e90ff',
+                            yellow: '#ffa502',
+                            green: '#2ed573',
+                            purple: '#a55eea',
+                            dark: '#2f3542',
+                            bg: '#f8f7f3' // Warm cream for the dot grid background
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #f8f7f3;
+            /* Authentic notebook dot grid pattern */
+            background-image: radial-gradient(#cbd5e1 2px, transparent 2px);
+            background-size: 24px 24px;
+            background-position: 0 0;
+            color: #1e293b;
+            overflow-x: hidden;
+        }
+
+        /* The signature dashed box from the reference image */
+        .dashed-box {
+            border: 2px dashed #94a3b8;
+            background-color: transparent;
+        }
+
+        /* Sticker badge (like the "TREND 13" red outline box) */
+        .outline-badge {
+            border: 3px solid #ff4757;
+            color: #ff4757;
+            background: transparent;
+            transform: rotate(-2deg);
+            display: inline-block;
+        }
+
+        /* 
+         * STICKER CARD EFFECT
+         * Massive white border, soft drop shadow, slight default tilt.
+         */
+        .sticker-card {
+            border: 6px solid #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+        }
+
+        .sticker-card:hover {
+            transform: scale(1.04) rotate(0deg) translateY(-4px) !important;
+            z-index: 20;
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Mini pop-out badges (like the "WOW!" blue tag) */
+        .pop-badge {
+            position: absolute;
+            top: -12px;
+            left: -12px;
+            background-color: #1e90ff;
+            color: white;
+            border: 3px solid white;
+            border-radius: 6px;
+            padding: 2px 10px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-style: italic;
+            font-size: 14px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+            transform: rotate(-12deg);
+            z-index: 10;
+        }
+        
+        .pop-badge.yellow { background-color: #ffa502; transform: rotate(10deg); left: auto; right: -12px; }
+        .pop-badge.red { background-color: #ff4757; }
+
+        /* Icon wrapper to act as a mini sticker inside the big sticker */
+        .icon-sticker {
+            background-color: #ffffff;
+            border-radius: 50%;
+            padding: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 52px;
+            height: 52px;
+        }
+
+        ::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col items-center justify-center py-16 px-4 sm:px-6">
+    
+    <main class="w-full max-w-[500px] mx-auto z-10 flex flex-col gap-10">
+        
+        <header class="flex flex-col items-center text-center">
+            
+            <!-- Avatar Sticker -->
+            <div class="relative w-36 h-36 mb-6">
+                <!-- Avatar image with thick white sticker border and tilt -->
+                <img src="https://avatars.githubusercontent.com/u/202057629?v=4" alt="Ashwin Jauhary" 
+                     class="w-full h-full rounded-full object-cover border-[6px] border-white shadow-xl rotate-3 transition-transform hover:rotate-0 duration-300">
+                <!-- Fun decorative element -->
+                <div class="pop-badge yellow text-xs">HEY!</div>
+            </div>
+            
+            <!-- Big tilted stylized header -->
+            <h1 class="text-4xl sm:text-5xl font-display font-black italic tracking-tight mb-4 -rotate-2">
+                ASHWIN JAUHARY
+            </h1>
+            
+            <!-- The signature dashed box from the UI reference -->
+            <div class="dashed-box p-4 sm:p-5 text-[15px] font-bold text-slate-800 leading-relaxed max-w-sm rotate-1 mx-auto relative bg-[#f8f7f3]">
+                BCA Student | Full Stack Developer | React, Node.js, PostgreSQL | Scalable Software and AI Powered Applications
+                <!-- Location pins inside dashed box -->
+                <div class="mt-4 flex flex-wrap justify-center gap-2">
+                    <span class="inline-flex items-center gap-1 bg-white border-2 border-slate-200 px-3 py-1 rounded-full text-xs text-slate-600 shadow-sm">
+                        📍 Kanpur, UP, India
+                    </span>
+                    <span class="inline-flex items-center gap-1 bg-white border-2 border-slate-200 px-3 py-1 rounded-full text-xs text-slate-600 shadow-sm">
+                        ✉ ashwin2431333@gmail.com
+                    </span>
+                </div>
+            </div>
+            
+        </header>
+
+        <div class="flex flex-col gap-5 w-full">
+            
+            <!-- Section Label -->
+            <div class="mt-4 mb-2 pl-2">
+                <span class="outline-badge px-3 py-1 text-sm font-display font-black italic tracking-widest uppercase">
+                    PORTFOLIO
+                </span>
+            </div>
+
+            <!-- Brutalist Portfolio - Primary Highlight Sticker -->
+            <a href="https://the-ashwin-jauhary.vercel.app/" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-sticker-red text-white flex items-center p-4 group no-underline -rotate-1">
+                <div class="pop-badge">WOW!</div>
+                <div class="icon-sticker">
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="10" fill="#E0F2FE"/>
+                        <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM11 19.93C7.06 19.43 4 16.05 4 12C4 7.95 7.06 4.57 11 4.07V19.93ZM13 4.07C16.94 4.57 20 7.95 20 12C20 16.05 16.94 19.43 13 19.93V4.07Z" fill="#0284C7"/>
+                        <path d="M12 2C14.76 2 17 6.48 17 12C17 17.52 14.76 22 12 22C9.24 22 7 17.52 7 12C7 6.48 9.24 2 12 2ZM12 20C13.66 20 15 16.42 15 12C15 7.58 13.66 4 12 4C10.34 4 9 7.58 9 12C9 16.42 10.34 20 12 20Z" fill="#38BDF8"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-xl font-display font-black italic tracking-wide truncate drop-shadow-md">Brutalist Portfolio</h2>
+                    <p class="text-[14px] font-bold text-white/90 truncate">The masterpiece showcase</p>
+                </div>
+                <svg class="w-6 h-6 ml-2 text-white opacity-70 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M9 5l7 7-7 7"></path></svg>
+            </a>
+
+
+            <div class="mt-8 mb-2 pl-2">
+                <span class="outline-badge px-3 py-1 text-sm font-display font-black italic tracking-widest uppercase" style="border-color: #1e90ff; color: #1e90ff;">
+                    CORE PRESENCE
+                </span>
+            </div>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/ashwin-jauhary/" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-sticker-blue text-white flex items-center p-4 group no-underline -rotate-1">
+                <div class="icon-sticker">
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" fill="#0A66C2" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22.227 0H1.767C0.792 0 0 0.776 0 1.729V22.271C0 23.224 0.792 24 1.767 24H22.227C23.197 24 24 23.224 24 22.271V1.729C24 0.776 23.197 0 22.227 0ZM7.118 20.452H3.559V9.034H7.118V20.452ZM5.337 7.433C4.195 7.433 3.272 6.51 3.272 5.367C3.272 4.225 4.195 3.302 5.337 3.302C6.479 3.302 7.402 4.225 7.402 5.367C7.402 6.51 6.479 7.433 5.337 7.433ZM20.453 20.452H16.894V14.884C16.894 13.556 16.868 11.849 15.045 11.849C13.196 11.849 12.912 13.292 12.912 14.789V20.452H9.355V9.034H12.775V10.594H12.823C13.299 9.691 14.464 8.742 16.19 8.742C19.789 8.742 20.453 11.11 20.453 14.408V20.452Z"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">LinkedIn</h2>
+                    <p class="text-[14px] font-bold text-white/80 truncate">Professional network</p>
+                </div>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/Ashwinjauhary" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-sticker-dark text-white flex items-center p-4 group no-underline rotate-2">
+                <div class="icon-sticker">
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" fill="#181717" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 0C5.37 0 0 5.37 0 12C0 17.31 3.435 21.81 8.205 23.385C8.805 23.495 9.03 23.12 9.03 22.81C9.03 22.535 9.015 21.585 9.015 20.585C5.67 21.31 4.965 18.975 4.965 18.975C4.425 17.595 3.63 17.22 3.63 17.22C2.535 16.47 3.705 16.485 3.705 16.485C4.92 16.575 5.565 17.73 5.565 17.73C6.645 19.59 8.4 19.05 9.075 18.735C9.18 17.97 9.48 17.445 9.81 17.145C7.14 16.845 4.335 15.81 4.335 11.145C4.335 9.81 4.8 8.73 5.565 7.875C5.445 7.575 5.025 6.345 5.685 4.68C5.685 4.68 6.69 4.365 9.03 5.955C9.99 5.685 11.01 5.55 12 5.55C12.99 5.55 14.01 5.685 14.97 5.955C17.31 4.365 18.315 4.68 18.315 4.68C18.975 6.345 18.555 7.575 18.435 7.875C19.2 8.73 19.665 9.81 19.665 11.145C19.665 15.825 16.845 16.845 14.175 17.145C14.595 17.505 14.97 18.21 14.97 19.305C14.97 20.865 14.955 22.14 14.955 22.515C14.955 22.815 15.18 23.19 15.795 23.085C20.565 21.795 24 17.31 24 12C24 5.37 18.63 0 12 0Z"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">GitHub</h2>
+                    <p class="text-[14px] font-bold text-white/70 truncate">828+ contributions</p>
+                </div>
+            </a>
+
+            <!-- LeetCode -->
+            <a href="https://leetcode.com/u/Ashwinjauhary/" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-sticker-yellow text-white flex items-center p-4 group no-underline -rotate-2">
+                <div class="icon-sticker bg-white/90">
+                    <svg class="w-7 h-7" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16.102 17.93l-2.697 2.607c-.466.467-1.111.662-1.823.662s-1.357-.195-1.824-.662l-4.332-4.363c-.467-.467-.702-1.15-.702-1.863s.235-1.357.702-1.824l4.319-4.38c.467-.467 1.125-.645 1.837-.645s1.357.195 1.823.662l2.697 2.606c.514.515 1.365.497 1.9-.038.535-.536.553-1.387.039-1.901l-2.609-2.636a5.055 5.055 0 0 0-2.445-1.337l2.467-2.503c.513-.514.498-1.366-.037-1.901-.535-.535-1.387-.552-1.902-.038l-10.1 10.101c-.981.982-1.497 2.337-1.497 3.834s.516 2.852 1.497 3.835l4.319 4.38c.981.981 2.335 1.496 3.832 1.496s2.852-.515 3.832-1.496l2.697-2.606c.514-.515.498-1.366-.037-1.901-.536-.535-1.387-.552-1.902-.038zm-10.102-3.835L16.273 4.22c.513-.514 1.365-.497 1.9.038.535.536.553 1.387.039 1.901L7.902 16.037c-.513.514-1.365.497-1.9-.038-.535-.535-.553-1.387-.039-1.901z" fill="#FFA116"/>
+                        <path d="M22.094 11.233H12.871c-.727 0-1.316.59-1.316 1.316s.589 1.316 1.316 1.316h9.223c.727 0 1.316-.59 1.316-1.316s-.589-1.316-1.316-1.316z" fill="#5C5C5C"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate text-slate-800">LeetCode</h2>
+                    <p class="text-[14px] font-bold text-slate-700 truncate">Algorithmic problem solving</p>
+                </div>
+            </a>
+
+            <!-- Resume -->
+            <a href="https://the-ashwin-jauhary.vercel.app/Resume.pdf" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-white text-slate-800 flex items-center p-4 group no-underline rotate-1 border-slate-200">
+                <div class="pop-badge red right-auto -left-3 rotate-[15deg]">PDF</div>
+                <div class="icon-sticker bg-slate-100 shadow-inner">
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M14 2H6C4.895 2 4 2.895 4 4V20C4 21.105 4.895 22 6 22H18C19.105 22 20 21.105 20 20V8L14 2Z" fill="#E2E8F0"/>
+                        <path d="M14 2V8H20" fill="#CBD5E1"/>
+                        <rect x="7" y="13" width="10" height="2" rx="1" fill="#94A3B8"/>
+                        <rect x="7" y="17" width="7" height="2" rx="1" fill="#94A3B8"/>
+                        <rect x="6" y="8" width="6" height="3" rx="1" fill="#EF4444"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">Resume</h2>
+                    <p class="text-[14px] font-bold text-slate-500 truncate">Official career dispatch</p>
+                </div>
+            </a>
+
+            <!-- Microsoft Learn -->
+            <a href="https://learn.microsoft.com/en-us/users/" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-[#0078D4] text-white flex items-center p-4 group no-underline -rotate-2">
+                <div class="icon-sticker">
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="9.5" height="9.5" fill="#f25022"/>
+                        <rect x="12.5" y="2" width="9.5" height="9.5" fill="#7fba00"/>
+                        <rect x="2" y="12.5" width="9.5" height="9.5" fill="#00a4ef"/>
+                        <rect x="12.5" y="12.5" width="9.5" height="9.5" fill="#ffb900"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">Microsoft Learn</h2>
+                    <p class="text-[14px] font-bold text-white/80 truncate">Certifications & training</p>
+                </div>
+            </a>
+
+            <!-- YHYPE -->
+            <a href="https://yhype.me/github/@Ashwinjauhary" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-sticker-purple text-white flex items-center p-4 group no-underline rotate-1">
+                <div class="icon-sticker">
+                    <svg class="w-7 h-7" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <defs><linearGradient id="hgrad" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0%" stop-color="#8B5CF6" /><stop offset="100%" stop-color="#D946EF" /></linearGradient></defs>
+                        <path d="M3 3V21H21" stroke="url(#hgrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <path d="M19 9L14 14L10 10L4 16" stroke="url(#hgrad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                        <circle cx="19" cy="9" r="2.5" fill="url(#hgrad)"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">Ÿ HŸPE</h2>
+                    <p class="text-[14px] font-bold text-white/80 truncate">Live dev standings</p>
+                </div>
+            </a>
+
+            <!-- Dev.to -->
+            <a href="https://dev.to/ashwinjauhary" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-black text-white flex items-center p-4 group no-underline -rotate-2">
+                <div class="icon-sticker">
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="24" height="24" rx="3" fill="#0A0A0A"/>
+                        <path d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6l.02 2.44.04 2.45.56-.02c.41 0 .63-.07.83-.26.24-.24.26-.36.26-2.2 0-1.91-.02-1.96-.29-2.18zM0 3v18h24V3H0zm10.16 15.3H7.53c-1.89 0-2.42-.14-3.13-.8-.57-.54-.66-1.12-.66-3.8V9.75c0-3 .04-3.21.57-3.79.6-.66 1.05-.75 3.32-.75h2.53v13.09zm5.33-2.07c0 3.32-.01 3.33-.86 3.6-.54.17-1.39.17-1.9.01-.64-.2-.84-.44-1.22-1.42l-.24-.62-.02-5.46-.02-5.45.2-1.24c.2-.95.5-1.39 1.14-1.63.45-.17 1.34-.17 1.77 0 .82.32.86.36.96 1.93.02.32.04 1.39.04 2.37l.01 1.77h-1.81v-1.12c0-1.16-.01-1.17-.18-1.29-.21-.15-.4-.11-.53.11-.08.13-.08.61-.1 4.5l-.02 4.34.12.19c.12.2.3.21.53.03.14-.11.16-.27.16-1.42v-1.14h1.83v2.24zm8.51-1.62c-.41 1.08-.73 1.54-1.43 2.03-.66.47-1.55.67-2.32.53-.46-.09-.94-.36-1.26-.7-.52-.56-.63-1.01-.63-2.73V9.76c0-2.52.05-2.76.47-3.32.48-.65 1.1-.92 1.98-.87 1.15.07 1.83.62 2.21 1.8.18.54.2 1.25.17 3.5l-.03 2.92-1.8-.02v-3.8c0-1.23-.03-1.36-.26-1.57-.27-.26-.52-.22-.68.1-.1.21-.11.75-.11 3.73v3.46l.1.18c.27.46.75.39.96-.13.11-.27.11-1.21.13-3.69v-3.39h1.8v3.49c.01 1.52-.01 2.59-.06 2.76z" fill="#FFF"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">Dev.to</h2>
+                    <p class="text-[14px] font-bold text-white/70 truncate">Technical dispatches</p>
+                </div>
+            </a>
+
+
+            <div class="mt-8 mb-2 pl-2">
+                <span class="outline-badge px-3 py-1 text-sm font-display font-black italic tracking-widest uppercase" style="border-color: #a55eea; color: #a55eea;">
+                    MAJOR PROJECTS
+                </span>
+            </div>
+
+            <!-- DevRoast AI -->
+            <a href="https://dev-roast-ai-sand.vercel.app/" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-[#ff5e57] text-white flex items-center p-4 group no-underline rotate-2">
+                <div class="icon-sticker">
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <defs><linearGradient id="fireGradSticker" x1="0%" y1="100%" x2="0%" y2="0%"><stop offset="0%" stop-color="#FF512F" /><stop offset="100%" stop-color="#F09819" /></linearGradient></defs>
+                        <path d="M12 2C12 2 8 6 8 11C8 14 10 15 10 15C10 15 8.5 13.5 8.5 11.5C8.5 11.5 5 13 5 17C5 20.866 8.134 24 12 24C15.866 24 19 20.866 19 17C19 12 14 9 14 9C14 9 15 11 15 13C15 13 18 10 12 2Z" fill="url(#fireGradSticker)"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">DevRoast AI</h2>
+                    <p class="text-[14px] font-bold text-white/90 truncate">Multi-AI GitHub audit tool</p>
+                </div>
+            </a>
+
+             <!-- BondSpace -->
+             <a href="https://bond-space.vercel.app" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-[#0be881] text-slate-900 flex items-center p-4 group no-underline -rotate-1">
+                <div class="icon-sticker bg-slate-900">
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <defs><linearGradient id="shieldGradSticker" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#38BDF8" /><stop offset="100%" stop-color="#3B82F6" /></linearGradient></defs>
+                        <path d="M12 1L3 5V11C3 16.55 6.84 21.74 12 23C17.16 21.74 21 16.55 21 11V5L12 1ZM10 17L5 12L6.41 10.59L10 14.17L17.59 6.58L19 8L10 17Z" fill="url(#shieldGradSticker)"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">BondSpace</h2>
+                    <p class="text-[14px] font-bold text-slate-800 truncate">E2E encrypted comms</p>
+                </div>
+            </a>
+
+            <!-- ClubSphere -->
+            <a href="https://club-sphere-sepia.vercel.app" target="_blank" rel="noopener noreferrer" 
+               class="sticker-card bg-[#485460] text-white flex items-center p-4 group no-underline rotate-1">
+                <div class="icon-sticker">
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <defs><linearGradient id="sphereGradSticker" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F43F5E" /><stop offset="100%" stop-color="#8B5CF6" /></linearGradient></defs>
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="url(#sphereGradSticker)" opacity="0.9"/>
+                        <path d="M2 17L12 22L22 17V7L12 12L2 7V17Z" fill="url(#sphereGradSticker)" opacity="0.7"/>
+                        <path d="M12 22V12L2 7V17L12 22Z" fill="url(#sphereGradSticker)"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">ClubSphere</h2>
+                    <p class="text-[14px] font-bold text-white/80 truncate">Campus OS — RBAC</p>
+                </div>
+            </a>
+
+            <div class="mt-8 mb-2 pl-2">
+                <span class="outline-badge px-3 py-1 text-sm font-display font-black italic tracking-widest uppercase" style="border-color: #2ed573; color: #2ed573;">
+                    CONTACT
+                </span>
+            </div>
+
+            <!-- Email Me -->
+            <a href="mailto:ashwin2431333@gmail.com" 
+               class="sticker-card bg-white text-slate-800 flex items-center p-4 group no-underline -rotate-1 border-slate-200">
+                <div class="icon-sticker bg-[#2ed573]/20 shadow-none">
+                    <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 6L12 13L21 6" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <rect x="2" y="4" width="20" height="16" rx="3" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="ml-4 flex-grow min-w-0">
+                    <h2 class="text-[18px] font-display font-black italic tracking-wide truncate">Email Me</h2>
+                    <p class="text-[14px] font-bold text-slate-500 truncate">Direct line for collaboration</p>
+                </div>
+            </a>
+        </div>
+
+        <footer class="mt-10 flex flex-col items-center justify-center">
+            
+            <button onclick="copyLink()" class="w-full py-4 bg-sticker-yellow border-[6px] border-white rounded-xl shadow-[0_8px_0_#d1d5db] active:translate-y-2 active:shadow-none transition-all text-slate-900 font-display font-black italic text-xl tracking-wide flex items-center justify-center gap-2 rotate-1 hover:rotate-0">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="18" cy="5" r="3"></circle>
+                    <circle cx="6" cy="12" r="3"></circle>
+                    <circle cx="18" cy="19" r="3"></circle>
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+                SHARE LINK
+            </button>
+            <p class="text-[12px] text-slate-500 mt-6 text-center px-4 font-bold bg-white/50 py-2 rounded-lg border border-slate-200">
+                All links are verified and maintained.
+            </p>
+            
+        </footer>
+    </main>
+
+    <!-- Sticker Toast Notification -->
+    <div id="toast" class="fixed bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-3 bg-white border-4 border-[#2ed573] shadow-[4px_4px_0_#2ed573] px-6 py-4 rounded-xl transition-all duration-300 opacity-0 pointer-events-none translate-y-8 z-50 -rotate-2">
+        <div class="w-8 h-8 rounded-full bg-[#2ed573] text-white flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+        </div>
+        <span class="font-display font-black italic text-slate-800 text-lg">COPIED!</span>
+    </div>
+
+    <script>
+        function copyLink() {
+            try {
+                // Use execCommand directly to avoid iframe permission blocks with navigator.clipboard
+                const tempInput = document.createElement("input");
+                tempInput.value = window.location.href;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand("copy");
+                document.body.removeChild(tempInput);
+                
+                // Show toast notification
+                const toast = document.getElementById('toast');
+                toast.classList.remove('opacity-0', 'translate-y-8');
+                toast.classList.add('opacity-100', 'translate-y-0');
+                
+                setTimeout(() => {
+                    toast.classList.remove('opacity-100', 'translate-y-0');
+                    toast.classList.add('opacity-0', 'translate-y-8');
+                }, 2000);
+            } catch (err) {
+                console.error('Failed to copy: ', err);
+            }
+        }
+    </script>
+</body>
+</html>
